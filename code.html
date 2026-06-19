@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GIIAVA Feed | Precision Nutrition for Global Supply</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Montserrat:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#5b6560",
+                        "on-tertiary-container": "#db9a2b",
+                        "on-surface-variant": "#414844",
+                        "surface-container-high": "#e8e8e4",
+                        "tertiary-fixed": "#ffddb2",
+                        "tertiary-container": "#533600",
+                        "primary-container": "#1b4332",
+                        "on-tertiary-fixed-variant": "#624000",
+                        "inverse-on-surface": "#f1f1ec",
+                        "on-error-container": "#93000a",
+                        "surface-white": "#FFFFFF",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "secondary-fixed": "#dbe5df",
+                        "on-primary-fixed": "#002114",
+                        "secondary-fixed-dim": "#bfc9c3",
+                        "surface-bright": "#fafaf5",
+                        "data-amber": "#F5B041",
+                        "secondary": "#57615c",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#3f4945",
+                        "on-tertiary-fixed": "#291800",
+                        "surface-container": "#eeeee9",
+                        "deep-forest": "#1B4332",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#a5d0b9",
+                        "surface-container-highest": "#e2e3de",
+                        "on-secondary-fixed": "#151d1a",
+                        "primary-fixed": "#c1ecd4",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb94c",
+                        "surface-dim": "#dadad6",
+                        "on-background": "#1a1c19",
+                        "outline-variant": "#c1c8c2",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "surface": "#fafaf5",
+                        "soft-sage": "#D8E2DC",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#1a1c19",
+                        "on-secondary": "#ffffff",
+                        "ink-black": "#141414",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#d8e2dc",
+                        "surface-variant": "#e2e3de",
+                        "surface-tint": "#3f6653",
+                        "surface-container-low": "#f4f4ef",
+                        "background": "#fafaf5",
+                        "inverse-surface": "#2f312e",
+                        "on-primary-container": "#86af99",
+                        "primary": "#012d1d",
+                        "outline": "#717973",
+                        "tertiary": "#372200"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "card-gap": "32px",
+                        "section-margin": "80px",
+                        "gutter": "24px",
+                        "container-padding": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "caption": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        /* Animation Classes */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+<script src="https://unpkg.com/webgl-shader-element@0.1.0/dist/webgl-shader-element.js" type="module"></script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Background Shader -->
+<!-- STITCH_SHADER_START:ANIMATION_7 class="fixed inset-0 w-full h-full -z-10 opacity-30" -->
+<div class="fixed inset-0 w-full h-full -z-10 opacity-30" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_7" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_7');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+uniform float u_time;
+uniform vec2 u_resolution;
+varying vec2 v_texCoord;
+
+// Simplex noise function
+vec3 permute(vec3 x) { return mod(((x*34.0)+1.0)*x, 289.0); }
+float snoise(vec2 v) {
+  const vec4 C = vec4(0.211324865405187, 0.366025403784439,
+           -0.577350269189626, 0.024390243902439);
+  vec2 i  = floor(v + dot(v, C.yy) );
+  vec2 x0 = v -   i + dot(i, C.xx);
+  vec2 i1;
+  i1 = (x0.x > x0.y) ? vec2(1.0, 0.0) : vec2(0.0, 1.0);
+  vec4 x12 = x0.xyxy + C.xxzz;
+  x12.xy -= i1;
+  i   = mod(i, 289.0);
+  vec3 p = permute( permute( i.y + vec3(0.0, i1.y, 1.0 ))
+  + i.x + vec3(0.0, i1.x, 1.0 ));
+  vec3 m = max(0.5 - vec3(dot(x0,x0), dot(x12.xy,x12.xy),
+    dot(x12.zw,x12.zw)), 0.0);
+  m = m*m ;
+  m = m*m ;
+  vec3 x = 2.0 * fract(p * C.www) - 1.0;
+  vec3 h = abs(x) - 0.5;
+  vec3 a0 = x - floor(x + 0.5);
+  float m0 = 1.0 - 13.0 * ( a0*a0 + h*h );
+  m *= m0;
+  vec3 g;
+  g.x  = a0.x  * x0.x  + h.x  * x0.y;
+  g.yz = a0.yz * x12.xz + h.yz * x12.yw;
+  return 130.0 * dot(m, g);
+}
+
+void main() {
+    vec2 uv = v_texCoord;
+    
+    // GIIAVA Brand Palette: Deep Forest #1b4332 and Soft Sage
+    vec3 color1 = vec3(0.106, 0.263, 0.196); // #1b4332
+    vec3 color2 = vec3(0.98, 0.98, 0.96);    // #fafaf5 (Surface)
+    vec3 color3 = vec3(0.25, 0.45, 0.35);    // Mid-tone green
+    
+    float noise1 = snoise(uv * 2.0 + u_time * 0.1);
+    float noise2 = snoise(uv * 4.0 - u_time * 0.05);
+    
+    float combined = noise1 * 0.5 + noise2 * 0.25 + 0.5;
+    
+    vec3 finalColor = mix(color1, color3, combined);
+    finalColor = mix(finalColor, color2, clamp(noise1 * 0.2, 0.0, 0.1));
+    
+    gl_FragColor = vec4(finalColor, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_7 -->
+<!-- Scroll Progress Indicator -->
+<div class="fixed top-0 left-0 h-1 bg-data-amber z-[100] w-0 transition-all duration-75 ease-out" id="scroll-progress"></div>
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-gutter py-4 w-full max-w-full bg-surface-white/70 backdrop-blur-lg shadow-sm border-b border-surface-white/20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-deep-forest" data-icon="biotech">biotech</span>
+<span class="text-headline-md font-headline-md font-bold text-deep-forest">GIIAVA Feed</span>
+</div>
+<button class="bg-deep-forest text-surface-white px-4 py-2 rounded-lg font-label-md text-label-md hover:scale-105 active:scale-95 transition-all duration-200">
+            Request Trial
+        </button>
+</nav>
+<!-- Hero Section -->
+<section class="relative w-full h-[100vh] flex flex-col justify-center px-gutter pt-20">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida/AP1WRLtm64A5-rcP_sIFprxy4elI5wpf9TnIsl8YSNQopueWbZtaoabBKFcIToyJcS44oTfk0aviR0pE0d3_9RxJxHdd_a3IY-LsoQgpCjQ08TU0QiiHfMPdZa8Qrxet6Jnhh_HP_I_eX4ghURluRfTM5MJCVv4YMyaPqAoVcLoLHylMZV_ab8Lv_2lFzOqG1KPOAAQRJyBxu2NJ8j-Y0VrGz_NWYagwSShkOmzQ7SYRoL0jX8MQP97IHcRIFw')"></div>
+<div class="absolute inset-0 bg-deep-forest/60 backdrop-brightness-50"></div>
+</div>
+<div class="relative z-10 max-w-xl">
+<p class="text-on-primary-container text-label-md font-label-md tracking-widest mb-4 opacity-90 uppercase">Specialty feed ingredients · Since 2003</p>
+<h1 class="text-surface-white font-headline-lg-mobile text-headline-lg-mobile leading-tight mb-6">
+                Better FCR. Better milk yield. <span class="text-data-amber">Lower cost per kg of output.</span>
+</h1>
+<p class="text-soft-sage text-body-md font-body-md mb-8 leading-relaxed">
+                Phospholipids, fractionated bypass fat, and standalone productivity boosters for aqua, poultry, and dairy. We sell on the output side of your ration economics.
+            </p>
+<div class="flex flex-col gap-4">
+<button class="bg-deep-forest text-surface-white font-headline-md text-body-md py-4 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 active:scale-95 transition-all duration-200 border border-soft-sage/20">
+                    Request a trial sample
+                </button>
+<button class="bg-surface-white/10 backdrop-blur-sm border border-surface-white/40 text-surface-white font-headline-md text-body-md py-4 rounded-xl hover:bg-surface-white/20 active:scale-95 transition-all duration-200">
+                    See what we solve
+                </button>
+</div>
+</div>
+</section>
+<!-- Species Quick Nav (Horizontal Scroll) -->
+<div class="bg-deep-forest/90 backdrop-blur-md py-8 border-t border-soft-sage/10 relative z-10">
+<div class="flex overflow-x-auto hide-scrollbar gap-6 px-gutter">
+<div class="flex-shrink-0 min-w-[140px] text-center group cursor-pointer hover:scale-105 active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined text-data-amber text-4xl mb-2 group-hover:-translate-y-1 transition-transform" data-icon="water_drop">water_drop</span>
+<p class="text-surface-white font-label-md text-label-md">Aqua</p>
+<p class="text-soft-sage/60 text-[10px] leading-tight mt-1">Shrimp &amp; Finfish</p>
+</div>
+<div class="flex-shrink-0 min-w-[140px] text-center group cursor-pointer hover:scale-105 active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined text-data-amber text-4xl mb-2 group-hover:-translate-y-1 transition-transform" data-icon="egg">egg</span>
+<p class="text-surface-white font-label-md text-label-md">Poultry</p>
+<p class="text-soft-sage/60 text-[10px] leading-tight mt-1">Broiler &amp; Layer</p>
+</div>
+<div class="flex-shrink-0 min-w-[140px] text-center group cursor-pointer hover:scale-105 active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined text-data-amber text-4xl mb-2 group-hover:-translate-y-1 transition-transform" data-icon="pets">pets</span>
+<p class="text-surface-white font-label-md text-label-md">Dairy</p>
+<p class="text-soft-sage/60 text-[10px] leading-tight mt-1">Transition Cows</p>
+</div>
+<div class="flex-shrink-0 min-w-[140px] text-center group cursor-pointer hover:scale-105 active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined text-data-amber text-4xl mb-2 group-hover:-translate-y-1 transition-transform" data-icon="pest_control_rodent">pest_control_rodent</span>
+<p class="text-surface-white font-label-md text-label-md">Swine</p>
+<p class="text-soft-sage/60 text-[10px] leading-tight mt-1">Monogastrics</p>
+</div>
+</div>
+</div>
+<!-- Problems & Solutions -->
+<section class="py-section-margin px-gutter bg-surface-container-low/80 backdrop-blur-sm relative z-10">
+<div class="mb-12 animate-on-scroll">
+<h2 class="text-deep-forest font-headline-lg-mobile text-headline-lg-mobile mb-4">Four production problems we get hired to fix</h2>
+<p class="text-on-surface-variant text-body-md">These are the conversations we have weekly with hatchery managers, feed-mill technical heads, and integrator nutritionists.</p>
+</div>
+<div class="space-y-6">
+<!-- Shrimp Card -->
+<div class="bg-surface-white/80 backdrop-blur-lg p-8 rounded-[24px] shadow-[0px_4px_20px_rgba(27,67,50,0.08)] border-l-4 border-data-amber border-t border-r border-b border-surface-white hover:scale-[0.98] active:scale-95 hover:shadow-xl transition-all duration-300 animate-on-scroll">
+<div class="flex justify-between items-start mb-6">
+<span class="text-4xl">🦐</span>
+<span class="bg-soft-sage/50 text-deep-forest px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Solution: GIIOFEED-Ly</span>
+</div>
+<h3 class="text-deep-forest font-headline-md text-headline-md mb-4">Shrimp post-larva survival isn't where you want it</h3>
+<p class="text-on-surface-variant text-body-md mb-6 leading-relaxed">
+                    Crustaceans don't have a vertebrate-style bile system, and shrimp post-larvae cannot synthesise phosphatidylcholine fast enough to keep up with demand. Dietary phospholipid supplementation supplies the PC the animal can't make in time.
+                </p>
+<a class="text-deep-forest font-label-md flex items-center gap-2 group" href="#">
+                    GIIOFEED-Ly for aquaculture <span class="group-hover:translate-x-2 transition-transform duration-300">→</span>
+</a>
+</div>
+<!-- Poultry Card -->
+<div class="bg-surface-white/80 backdrop-blur-lg p-8 rounded-[24px] shadow-[0px_4px_20px_rgba(27,67,50,0.08)] border-l-4 border-deep-forest border-t border-r border-b border-surface-white hover:scale-[0.98] active:scale-95 hover:shadow-xl transition-all duration-300 animate-on-scroll" style="transition-delay: 100ms;">
+<div class="flex justify-between items-start mb-6">
+<span class="text-4xl">🐔</span>
+<span class="bg-soft-sage/50 text-deep-forest px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Solution: Early Supplementation</span>
+</div>
+<h3 class="text-deep-forest font-headline-md text-headline-md mb-4">7-day broiler weights miss target; uniformity drifts</h3>
+<p class="text-on-surface-variant text-body-md mb-6 leading-relaxed">
+                    Bile production in chicks under 21 days is the gating factor on fat absorption; phospholipid supplementation closes the gap so the metabolisable energy actually lands in the bird.
+                </p>
+<a class="text-deep-forest font-label-md flex items-center gap-2 group" href="#">
+                    For poultry integrators <span class="group-hover:translate-x-2 transition-transform duration-300">→</span>
+</a>
+</div>
+<!-- Dairy Card -->
+<div class="bg-surface-white/80 backdrop-blur-lg p-8 rounded-[24px] shadow-[0px_4px_20px_rgba(27,67,50,0.08)] border-l-4 border-data-amber border-t border-r border-b border-surface-white hover:scale-[0.98] active:scale-95 hover:shadow-xl transition-all duration-300 animate-on-scroll" style="transition-delay: 200ms;">
+<div class="flex justify-between items-start mb-6">
+<span class="text-4xl">🐄</span>
+<span class="bg-soft-sage/50 text-deep-forest px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Solution: MilkGro</span>
+</div>
+<h3 class="text-deep-forest font-headline-md text-headline-md mb-4">Cows are losing body condition in early lactation</h3>
+<p class="text-on-surface-variant text-body-md mb-6 leading-relaxed">
+                    Rumen-bypass fat lifts ration energy density without rumen acidification; bypass choline supports the liver through the negative-energy-balance window.
+                </p>
+<a class="text-deep-forest font-label-md flex items-center gap-2 group" href="#">
+                    MilkGro for dairy <span class="group-hover:translate-x-2 transition-transform duration-300">→</span>
+</a>
+</div>
+<!-- Economic Card -->
+<div class="bg-surface-white/80 backdrop-blur-lg p-8 rounded-[24px] shadow-[0px_4px_20px_rgba(27,67,50,0.08)] border-l-4 border-deep-forest border-t border-r border-b border-surface-white hover:scale-[0.98] active:scale-95 hover:shadow-xl transition-all duration-300 animate-on-scroll" style="transition-delay: 300ms;">
+<div class="flex justify-between items-start mb-6">
+<span class="text-4xl">📉</span>
+<span class="bg-soft-sage/50 text-deep-forest px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Solution: FatXcel</span>
+</div>
+<h3 class="text-deep-forest font-headline-md text-headline-md mb-4">Your feed cost per kg liveweight keeps creeping up</h3>
+<p class="text-on-surface-variant text-body-md mb-6 leading-relaxed">
+                    FatXcel-BR lets the integrator reduce added-fat inclusion, taking cost out of the ration without losing performance. Output side is where the margin is.
+                </p>
+<a class="text-deep-forest font-label-md flex items-center gap-2 group" href="#">
+                    FatXcel-BR &amp; -EG <span class="group-hover:translate-x-2 transition-transform duration-300">→</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Why GIIAVA -->
+<section class="py-section-margin px-gutter bg-surface/80 backdrop-blur-sm relative z-10">
+<div class="mb-12 animate-on-scroll">
+<h2 class="text-deep-forest font-headline-lg-mobile text-headline-lg-mobile mb-4">Why integrators choose GIIAVA Feed</h2>
+<p class="text-on-surface-variant text-body-md">We compete on technical depth, multi-region supply, and verifiable on-site trial protocols.</p>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div class="flex gap-4 p-4 rounded-xl hover:bg-soft-sage/40 hover:scale-[0.98] active:scale-95 transition-all duration-300 animate-on-scroll">
+<div class="flex-shrink-0 w-12 h-12 bg-primary-container text-surface-white rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="science">science</span>
+</div>
+<div>
+<h4 class="text-deep-forest font-headline-md text-[18px] mb-1">Bench-testable claims</h4>
+<p class="text-on-surface-variant text-body-md">30-minute stability protocols to verify active content on-site.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 rounded-xl hover:bg-soft-sage/40 hover:scale-[0.98] active:scale-95 transition-all duration-300 animate-on-scroll" style="transition-delay: 100ms;">
+<div class="flex-shrink-0 w-12 h-12 bg-primary-container text-surface-white rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="factory">factory</span>
+</div>
+<div>
+<h4 class="text-deep-forest font-headline-md text-[18px] mb-1">Manufactured, not traded</h4>
+<p class="text-on-surface-variant text-body-md">Focused manufacturer with own de-oiling and downstream processing.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 rounded-xl hover:bg-soft-sage/40 hover:scale-[0.98] active:scale-95 transition-all duration-300 animate-on-scroll" style="transition-delay: 200ms;">
+<div class="flex-shrink-0 w-12 h-12 bg-primary-container text-surface-white rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="public">public</span>
+</div>
+<div>
+<h4 class="text-deep-forest font-headline-md text-[18px] mb-1">Three-continent supply</h4>
+<p class="text-on-surface-variant text-body-md">Logistics hubs in India, Singapore, and the Netherlands.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 rounded-xl hover:bg-soft-sage/40 hover:scale-[0.98] active:scale-95 transition-all duration-300 animate-on-scroll" style="transition-delay: 300ms;">
+<div class="flex-shrink-0 w-12 h-12 bg-primary-container text-surface-white rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+</div>
+<div>
+<h4 class="text-deep-forest font-headline-md text-[18px] mb-1">Trial-data partnership</h4>
+<p class="text-on-surface-variant text-body-md">Design in-house validation protocols with our technical assistance.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mt-8 justify-center animate-on-scroll" style="transition-delay: 400ms;">
+<span class="bg-surface-container-high/80 backdrop-blur-sm px-4 py-2 rounded-full text-label-md font-label-md text-deep-forest border border-outline-variant hover:bg-soft-sage/50 transition-colors cursor-default">✓ FSSC 22000</span>
+<span class="bg-surface-container-high/80 backdrop-blur-sm px-4 py-2 rounded-full text-label-md font-label-md text-deep-forest border border-outline-variant hover:bg-soft-sage/50 transition-colors cursor-default">✓ Halal</span>
+<span class="bg-surface-container-high/80 backdrop-blur-sm px-4 py-2 rounded-full text-label-md font-label-md text-deep-forest border border-outline-variant hover:bg-soft-sage/50 transition-colors cursor-default">✓ Kosher</span>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="bg-deep-forest/95 backdrop-blur-md py-section-margin px-gutter text-center relative overflow-hidden z-10 border-t border-soft-sage/10">
+<div class="relative z-10 animate-on-scroll">
+<h2 class="text-surface-white font-headline-lg-mobile text-headline-lg-mobile mb-6">Send us the species and the ration. We'll send a trial sample.</h2>
+<p class="text-soft-sage text-body-md mb-10 max-w-lg mx-auto">Three lines of brief — species, stage, current ration energy density or FCR baseline — and we'll send a technical contact in 48 hours.</p>
+<div class="flex flex-col gap-4">
+<button class="bg-data-amber text-deep-forest font-headline-md text-body-md py-4 rounded-xl font-bold shadow-lg flex items-center justify-center gap-2 hover:-translate-y-1 active:scale-95 transition-all duration-200">
+                    Request a feed trial sample <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="bg-surface-white/5 backdrop-blur-sm border-2 border-soft-sage/40 text-surface-white font-headline-md text-body-md py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-surface-white/10 hover:-translate-y-1 active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="forum">forum</span> WhatsApp
+                </button>
+</div>
+</div>
+<!-- Decorative subtle background shape -->
+<div class="absolute -bottom-24 -right-24 w-64 h-64 bg-primary-container rounded-full blur-3xl opacity-30 animate-pulse"></div>
+</section>
+<!-- Footer -->
+<footer class="w-full px-gutter py-section-margin flex flex-col items-center gap-base text-center bg-deep-forest/95 backdrop-blur-md relative z-10">
+<div class="text-headline-md font-headline-md text-surface-white mb-4">GIIAVA Feed</div>
+<div class="grid grid-cols-2 gap-x-8 gap-y-4 text-left mb-8 w-full max-w-sm">
+<div class="flex flex-col gap-2">
+<h5 class="text-soft-sage font-label-md text-[12px] uppercase tracking-widest opacity-60">Products</h5>
+<a class="text-soft-sage/80 hover:text-data-amber transition-colors text-label-md" href="#">GIIOFEED</a>
+<a class="text-soft-sage/80 hover:text-data-amber transition-colors text-label-md" href="#">MilkGro</a>
+<a class="text-soft-sage/80 hover:text-data-amber transition-colors text-label-md" href="#">FatXcel</a>
+</div>
+<div class="flex flex-col gap-2">
+<h5 class="text-soft-sage font-label-md text-[12px] uppercase tracking-widest opacity-60">Species</h5>
+<a class="text-soft-sage/80 hover:text-data-amber transition-colors text-label-md" href="#">Aqua</a>
+<a class="text-soft-sage/80 hover:text-data-amber transition-colors text-label-md" href="#">Poultry</a>
+<a class="text-soft-sage/80 hover:text-data-amber transition-colors text-label-md" href="#">Dairy</a>
+</div>
+</div>
+<p class="text-soft-sage/80 text-label-md font-label-md mb-2">info@giiava.com</p>
+<p class="text-soft-sage/60 text-[12px] leading-relaxed">
+            India: +91 20 25469360<br/>
+            Singapore: +65 6515 5121<br/>
+            Netherlands: +31 20 3695948
+        </p>
+<hr class="w-full border-soft-sage/10 my-8"/>
+<p class="text-soft-sage/40 text-caption font-caption mb-16">
+            © 2024 GIIAVA Feed. All rights reserved. Precision Nutrition for Global Supply.
+        </p>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 bg-surface-white/90 backdrop-blur-lg shadow-[0px_-4px_20px_rgba(27,67,50,0.08)] z-50 border-t border-surface-white/20 pb-safe">
+<a class="flex flex-col items-center justify-center p-2 text-on-surface-variant hover:text-data-amber hover:-translate-y-1 active:scale-95 rounded-xl transition-all duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="water_drop">water_drop</span>
+<span class="text-label-md font-label-md text-[10px] mt-1">Aqua</span>
+</a>
+<a class="flex flex-col items-center justify-center p-2 text-on-surface-variant hover:text-data-amber hover:-translate-y-1 active:scale-95 rounded-xl transition-all duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="egg">egg</span>
+<span class="text-label-md font-label-md text-[10px] mt-1">Poultry</span>
+</a>
+<a class="flex flex-col items-center justify-center p-2 text-on-surface-variant hover:text-data-amber hover:-translate-y-1 active:scale-95 rounded-xl transition-all duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="pets">pets</span>
+<span class="text-label-md font-label-md text-[10px] mt-1">Dairy</span>
+</a>
+<a class="flex flex-col items-center justify-center p-2 text-on-surface-variant hover:text-data-amber hover:-translate-y-1 active:scale-95 rounded-xl transition-all duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="pest_control_rodent">pest_control_rodent</span>
+<span class="text-label-md font-label-md text-[10px] mt-1">Swine</span>
+</a>
+</nav>
+<script>
+        // Scroll Progress Indicator
+        const progressBar = document.getElementById('scroll-progress');
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            progressBar.style.width = scrolled + '%';
+        });
+
+        // Intersection Observer for Scroll Reveals
+        const observerOptions = { 
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    // Optional: stop observing once revealed
+                    // observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body></html>
